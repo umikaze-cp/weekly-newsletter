@@ -302,6 +302,7 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | PILOTシリーズ（S&K Consultant） | Vol.33 |
 | 采配（SAIHAI）（J.NOVA） | Vol.34 |
 | 飲食店のAI電話＋予約受付（AdvaNceD IoT）（デバイスエージェンシー） | Vol.35 |
+| freee勤怠管理代行（freee） | Vol.36 |
 
 運用ルール：
 - 直近5号以内に紹介したツールは再掲しない
@@ -362,6 +363,7 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | 既定値（デフォルト設定） | Vol.33 |
 | 補助対象経費 | Vol.34 |
 | マスタデータ | Vol.35 |
+| 省力化指数 | Vol.36 |
 | BPM（ビジネスプロセスマネジメント） | Vol.10 |
 | デジタルデバイド | Vol.11 |
 | 業務棚卸し | Vol.12 |
