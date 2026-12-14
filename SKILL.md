@@ -303,6 +303,7 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | 采配（SAIHAI）（J.NOVA） | Vol.34 |
 | 飲食店のAI電話＋予約受付（AdvaNceD IoT）（デバイスエージェンシー） | Vol.35 |
 | freee勤怠管理代行（freee） | Vol.36 |
+| AI業務導入 90日スターターパック（SalesDock） | Vol.37 |
 
 運用ルール：
 - 直近5号以内に紹介したツールは再掲しない
@@ -364,6 +365,7 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | 補助対象経費 | Vol.34 |
 | マスタデータ | Vol.35 |
 | 省力化指数 | Vol.36 |
+| シート（Seat） | Vol.37 |
 | BPM（ビジネスプロセスマネジメント） | Vol.10 |
 | デジタルデバイド | Vol.11 |
 | 業務棚卸し | Vol.12 |
