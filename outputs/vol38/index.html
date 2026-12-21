@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://www.aidx-weekly.com/outputs/vol38/">
+  <link rel="manifest" href="../../manifest.json">
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+  <title>AI×DX Weekly - Vol.38（2026年12月21日号）</title>
+  <style>
+    /* ======================
+       タブレット対応（681px〜840px）
+       iPad縦向き768px をカバー
+       ====================== */
+    @media only screen and (min-width: 681px) and (max-width: 840px) {
+      .email-container { width: 94% !important; max-width: 800px !important; }
+      .content-cell { padding-left: 28px !important; padding-right: 28px !important; }
+      .card-cell { padding: 18px 20px !important; }
+      .body-text { font-size: 15px !important; line-height: 1.8 !important; }
+      .header-title { font-size: 28px !important; }
+      .section-heading { font-size: 21px !important; }
+    }
+
+    /* ======================
+       スマートフォン対応（680px以下）
+       iPhone / Android をカバー
+       ====================== */
+    @media only screen and (max-width: 680px) {
+      .email-container { width: 100% !important; max-width: 100% !important; }
+      .header-title { font-size: 22px !important; }
+      .content-cell { padding-left: 16px !important; padding-right: 16px !important; }
+      .card-cell { padding: 14px 14px !important; }
+      .section-heading { font-size: 18px !important; }
+      .body-text { font-size: 14px !important; line-height: 1.8 !important; }
+      .source-link { display: inline-block !important; padding: 4px 0 !important; }
+      .library-link { font-size: 13px !important; }
+    }
+    .library-link { transform-origin: right center; }
+    .library-link:hover { transform: scale(1.2); }
+    .library-link:hover .library-emoji {
+      display: inline-block;
+      animation: book-wiggle 0.4s ease-in-out;
+    }
+    @keyframes book-wiggle {
+      0% { transform: rotate(0deg); }
+      25% { transform: rotate(-8deg); }
+      50% { transform: rotate(8deg); }
+      75% { transform: rotate(-4deg); }
+      100% { transform: rotate(0deg); }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f5f5; font-family:system-ui,-apple-system,'Hiragino Sans','Yu Gothic',sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+    <tr>
+      <td align="center" style="padding:20px 10px;">
+        <!--[if mso]><table role="presentation" width="800" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+        <table role="presentation" class="email-container" width="800" cellpadding="0" cellspacing="0" style="background:#ffffff; border-radius:8px; overflow:hidden; max-width:800px; width:100%;">
+
+          <!-- ヘッダー -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#1e3a5f,#2563eb); padding:30px; text-align:center; color:#ffffff;">
+              <div style="display:inline-flex; align-items:center; gap:8px;">
+                <img src="../../images/apple-touch-icon.png" alt="" width="32" height="32" style="border-radius:6px; width:32px; height:32px;">
+                <h1 class="header-title" style="margin:0; font-size:26px; letter-spacing:1px;">AI×DX Weekly</h1>
+              </div>
+              <p style="margin:8px 0 0; font-size:14px; opacity:0.9;">Vol.38 ｜ 2026年12月21日号</p>
+              <p style="margin:12px 0 0; font-size:13px; opacity:0.75;">税制の大綱、帳票のAI、不正アクセスの数字。</p>
+            </td>
+          </tr>
+
+          <!-- イントロ -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 8px;">
+              <p class="body-text" style="margin:0; font-size:15px; line-height:1.8; color:#374151;">
+                今号は、12月17日から21日に出た発表を3本選んだ。自由民主党と日本維新の会は12月18日、令和9年度税制改正大綱を決め、中小企業向けの賃上げ促進税制の見直しと、中小企業経営強化税制の適用期限の3年延長（関係法令の改正を前提）などを示したが、これは与党が決めた大綱で、閣議決定や国会での成立の前の段階にある（本誌の確認の範囲）。Scalebase株式会社は12月17日付のリリースで、複雑な売り方に強い販売管理「Scalebase」に、帳票のレイアウトをAIが作成・修正する「AI帳票」を加えたと発表した。東京商工リサーチは12月21日、不正アクセスと情報セキュリティ対策のアンケート調査の結果を公表し、有効回答4,618社のうち、2020年以降に不正アクセスを1回以上受けた企業は13.2%だった（同社は資本金1億円以上を大企業としている）。
+              </p>
+            </td>
+          </tr>
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:20px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+  <!-- 広告枠A（AdSense承認後にコードを挿入） -->
+  <tr>
+    <td class="content-cell ad-slot" data-ad-slot="a" style="padding:0 40px;">
+      <!-- AdSense code goes here -->
+    </td>
+  </tr>
+
+
+
+          <!-- ============================================ -->
+          <!-- ★ 配置順序の厳守ルール ★                      -->
+          <!-- 1. 📰 今週のニュース TOP3                    -->
+          <!-- 2. 🛠️ 今週のおすすめツール                   -->
+          <!-- 3. 📖 用語解説                              -->
+          <!-- 4. 💬 編集者コメント                        -->
+          <!-- 5. 📚 Weeklyライブラリへリンク（フッター直前）-->
+          <!-- 6. フッター                                  -->
+          <!-- ============================================ -->
+
+          <!-- ============================================ -->
+          <!-- 📰 今週のAI×DXニュース TOP3                 -->
+          <!-- ============================================ -->
+
+          <!-- Section 1 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">📰 今週のAI×DXニュース TOP3</h2>
+            </td>
+          </tr>
+
+          <!-- NEWS 01 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#f0f6ff; border:1px solid #bfdbfe; border-radius:8px; padding:24px;">
+                    <p style="margin:0 0 8px; color:#6b7280; font-size:12px; font-weight:600; letter-spacing:0.5px;">NEWS 01</p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">与党（自由民主党・日本維新の会）、令和9年度税制改正大綱を12月18日に決定――中小企業向けの賃上げ促進税制を見直し、中小企業経営強化税制は適用期限を3年延長して対象設備を追加（関係法令の改正を前提）（自由民主党）</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">Tax Reform Outline / Wage-Increase Tax Credit / SME Capital Investment</span></p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      自由民主党は、令和9年度税制改正大綱が12月18日に決定したと、同党のニュースページで知らせた。同ページによると、大綱は党税制調査会で議論を行い、日本維新の会との協議を経て決まった。大綱のPDFの表紙も、日付は令和8年12月18日、名義は自由民主党と日本維新の会である。つまり、この大綱は与党が決めたもので、閣議決定や国会での成立を経たものとは読めない。12月21日に本誌が確認した財務省の「税制改正の概要」のページには、令和9年度の「税制改正の大綱」の掲載がなく、閣議決定された大綱として読めるものは確認できなかった。法案の提出も、本誌は確認していない。以下は、大綱の本文のうち、中小企業向けの2つの税制の記載である。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      1つ目は、給与等の支給額が増加した場合の税額控除制度のうち、中小企業向けの措置（大綱の第一は「賃上げ促進税制」と書く）である。大綱は、この措置を見直すとしている（第一では、中小企業経営強化税制とあわせて見直し、「投資と賃上げの好循環」の実現に向けた措置を創設すると書く）。対象は、中小企業者等が令和9年4月1日から令和12年3月31日までの間に開始する事業年度である。継続雇用者給与等支給増加割合が3%以上で、国内設備投資額が当期償却費総額の90%以上なら、当期の雇用者給与等支給額から前期の雇用者給与等支給額を引いた金額に20%（増加割合が6%以上なら35%）を掛けた金額を、増加割合が3%以上でその設備投資の要件を満たさない場合は15%（6%以上なら25%）を掛けた金額を、税額控除できる。当期にくるみん認定またはえるぼし認定（2段階目以上）を受けた場合か、当期末にプラチナくるみん認定またはプラチナえるぼし認定を受けている場合は、この割合に5%を加える。控除税額は当期の法人税額の20%が上限で、超えた分は1年間繰り越せるが、繰り越した分を控除できるのは、その事業年度の継続雇用者給与等支給額が前期を超える場合に限るとされている。控除の基礎になる金額にも、前期の雇用者給与等支給額（雇用調整助成金などの額を除く）の15%相当額などによる上限が、注記に書かれている。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      2つ目は、中小企業者等が特定経営力向上設備等を取得した場合の特別償却又は税額控除制度（中小企業経営強化税制）である。大綱は、関係法令の改正を前提に、適用期限を3年延長するとし、次の措置を講ずるとしている。特定経営力向上設備等に、経済産業大臣の確認を受けた投資計画に記載された投資の目的を達成するために必要不可欠な設備（機械装置、工具及び器具備品、建物附属設備、特定ソフトウエアで、一定の規模以上のものに限る）を加え、普通償却限度額との合計で取得価額までの特別償却（即時償却）と、取得価額の7%の税額控除との選択適用ができる。税額控除は、大綱が「一定の中小企業者等」とする、資本金・出資金が3,000万円を超える法人（農業協同組合等と商店街振興組合を除く）以外の中小企業者等では10%である。投資計画が経済産業大臣の確認を受けるための要件は、設備投資により同一の業務量等を達成するための労働投入量の減少等が図られ、事業者の労働生産性を一定程度向上させるものとして一定の基準を満たすこと、投資計画の実施期間に継続雇用者給与等支給額と国内設備投資額を増加させることが明確に示されていること、投資計画の継続雇用者給与等支給増加割合の目標が数値で3%以上であること、国内設備投資割合の目標が数値で90%以上であること、の4つである。設備を事業の用に供する事業年度の継続雇用者給与等支給増加割合が6%以上なら、税額控除は10%（上の「一定の中小企業者等」は13%）になる。その事業年度の増加割合または国内設備投資割合が目標値未満なら、特別償却も税額控除も使えない。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      設備の規模の要件は、機械装置が1台または1基の取得価額160万円以上、工具及び器具備品が1台または1基40万円以上、建物附属設備と特定ソフトウエアがそれぞれ一の取得価額40万円以上である。加える設備には、コインランドリー業（管理のおおむね全部を他の者に委託するものに限る）と暗号資産マイニング業の用に供するもの、医療保健業を行う事業者が取得等をするものと主として電気の販売のために取得等をする発電設備、IoT自販機・GPUサーバー・両替機（主たる事業の用に供するものを除く）を含まないとされている。大綱のPDFの本文に、AIという語は出てこない。特定ソフトウエアの範囲も書かれていないため、AIのソフトウエアが対象に入るかどうかは、大綱からは分からない。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      このほか大綱は、経営規模拡大設備について、投資計画を策定する一定の事業者に、基準事業年度（経営力向上計画の認定申請の日を含む事業年度の前事業年度）の売上高が1億円超10億円以下で、基準事業年度の付加価値労働生産性が前の事業年度から3%以上向上した、または継続雇用者給与等支給額が前の事業年度から3%以上増加した「特定事業者」を加えるとしている。第一では、売上高100億円超を目指す企業向けの類型に、売上高1億円超10億円以下の企業を対象として追加すると書く。
+                    </p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      大綱は2つの税制とも、税額控除の割合や使える条件を、給与の伸びと設備投資の額の割合を使って決めている。中小企業の担当者は、自社の給与総額と設備投資の今の数字を手元に置いておくと、制度が正式に決まったあとに、特別償却（即時償却）と税額控除のどちらが使えるのか、使えないのかを見極めやすいと思う。
+                    </p>
+                    <p style="margin:0 0 4px;"><a href="https://www.jimin.jp/news/policy/214884.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 自由民主党「「強い経済」の実現と社会課題に対応 令和9年度税制改正大綱が決定」（2026年12月18日）</a></p>
+                    <p style="margin:0 0 4px;"><a href="https://storage.jimin.jp/pdf/news/policy/214884_1.pdf" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 自由民主党・日本維新の会「令和9年度税制改正大綱」（令和8年12月18日、PDF）</a></p>
+                    <a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/index.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 補助出典: 財務省「税制改正の概要」（日付の記載なし、2026年12月21日に本誌が確認）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- NEWS 02 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:8px; padding:24px;">
+                    <p style="margin:0 0 8px; color:#6b7280; font-size:12px; font-weight:600; letter-spacing:0.5px;">NEWS 02</p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">Scalebase、複雑な売り方に強い販売管理「Scalebase」に、帳票のレイアウトをAIが作成・修正する「AI帳票」を追加――12月17日付のリリースで発表、帳票のPDFなどを読み込むとAIがレイアウトを組み立て、修正は言葉で指示（Scalebase株式会社）</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">AI Form Generation / Sales Management / Document Layout</span></p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      Scalebase株式会社は、2026年12月17日付のリリースで、同社の販売管理「Scalebase」に新機能「AI帳票」を加え、提供を開始したと発表した。リリースは、Scalebaseを、見積から契約、請求・決済、入金、収益認識までを一つのデータでつなぐ販売管理で、サブスクリプション（継続課金）、従量課金、AI課金、日割り、値上げ・料金改定など、複雑な料金・契約を扱えると説明している。AI帳票は、この製品のなかの機能で、見積書や申込書などの帳票のレイアウトを、AIで作成・修正できるようにするものである。リリースは、提供を開始した日を書いていない。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      同社によると、使い方は2つある。1つ目は作成で、帳票のPDFなどのデータや画像を読み込んで「AI作成」を押すと、AIが内容を読み取り、そのまま編集できる帳票レイアウトを組み立てる。紙の帳票を撮影した画像からでも作れ、AIが社印やロゴと判断した部分は画像として配置するという。2つ目は修正で、直したい内容をふだんの言葉で伝えると、AIが帳票を直す。帳票全体の調整にも一部分の修正にも対応し、一部分を直すときは5色の蛍光ペンでマークして、色ごとに指示できる。作成した帳票は、Scalebaseの中でそのまま使えるため、契約・請求・会計までつながると同社は書いている。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      同社は、この機能の価値として、取引先に出している帳票の見た目を変えずにScalebaseへ移行できること、見積書や申込書をはじめ帳票の種類を問わず作成できることを挙げ、帳票の枚数による課金もないと書く。帳票の種類を問わないというのは同社の説明で、本誌は個別の帳票での動作を確かめていない。一方、リリースは、AI帳票の料金や対象のプランを書いていない。また、リリースの説明の範囲では、AI帳票はScalebaseのなかの機能で、Scalebaseを使わずに単独で使えるとは書かれていない。
+                    </p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      本誌のVol.35では、取引先から届く注文書・納品書・見積書などの帳票を、いま使っている基幹システムに取り込めるデータに変えるサービスを扱った。AI帳票は、自社が出す帳票のレイアウトを作る・直す機能で、扱う方向が違う。帳票づくりの手間を減らしたい場合は、いま使っている見積・請求のソフトに、帳票のレイアウトを直す機能があるかを見ておくと、比べる材料になると思う。
+                    </p>
+                    <a href="https://prtimes.jp/main/html/rd/p/000000065.000050107.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: Scalebase株式会社「複雑な売り方に強い販売管理「Scalebase」、新機能「AI帳票」をリリース。データからAIが帳票を作成し、修正も言葉で頼むだけ」（PR TIMES、2026年12月17日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- NEWS 03 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#fefce8; border:1px solid #fde68a; border-radius:8px; padding:24px;">
+                    <p style="margin:0 0 8px; color:#6b7280; font-size:12px; font-weight:600; letter-spacing:0.5px;">NEWS 03</p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">東京商工リサーチ、「不正アクセスと情報セキュリティ対策に対するアンケート」の結果を12月21日に公表――2020年以降に不正アクセスを1回以上受けた企業は13.2%で、同社の前回（2024年8月）の9.2%から上昇、大企業20.1%・中小企業12.7%（有効回答4,618社、同社は資本金1億円以上を大企業、1億円未満を中小企業とする）（東京商工リサーチ）</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">Unauthorized Access Survey / Information Security / Large vs SME</span></p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      東京商工リサーチ（TSR）は12月21日、2026年12月1日〜8日にインターネットで行った「不正アクセスと情報セキュリティ対策に対するアンケート」調査の結果を、「TSRデータインサイト」で公表した。有効回答は4,618社である。同社は、資本金1億円以上を大企業、資本金1億円未満（個人企業等を含む）を中小企業と定義し、不正アクセスは総務省の定義（利用する権限を与えられていないコンピュータに対して、不正に接続しようとすること。実際にそのコンピュータに侵入したり、利用したりすること）によるとしている。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      「2020年以降で、貴社では不正アクセスを受けましたか」（択一回答）という設問に4,618社が答え、1回以上受けた企業は613社（構成比13.2%）だった。同社は、前回の2024年8月の調査の9.2%を4.0ポイント上回ったとして、ページの題に「13.2%に急上昇」と書いている。前回のページによると、前回は2024年8月1〜13日にインターネットで行われ、同じ設問文に5,735社が答えており、今回と回答した社数は同じではない（大企業・中小企業の区分と不正アクセスの定義は、前回のページの記載も今回と同じ）。規模別では、1回以上受けた企業の割合は中小企業が12.7%、大企業が20.1%で、産業別では金融・保険業の21.2%が最も高かった。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      対策を尋ねた設問（Q2、複数回答、4,748社が回答）では、「セキュリティ対策ソフトを導入、見直した」が2,193社（46.1%）で最も多く、「自社の情報セキュリティの脆弱性を点検」が1,486社（31.2%）、「研修の実施」が1,298社（27.3%）、「特に対策していない」が1,126社（23.7%）だった。同社によると、大企業は中小企業より、「研修実施」で36.5ポイント、「脆弱性を点検」で23.5ポイント高い。課題を尋ねた設問（Q3、複数回答、4,563社が回答）では、「従業員の意識改革・リテラシー向上」が1,844社（40.4%）、「対策費用の捻出」が1,691社（37.0%）、「専門知識のある人材の確保」が1,659社（36.3%）で、同社によると、課題として挙げた割合は、大企業が中小企業を、「従業員の意識改革・リテラシー向上」で24.5ポイント、「専門知識のある人材の確保」で24.2ポイント上回った。
+                    </p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      同社のページの冒頭には「AIを通じた不正アクセスが深刻さを増すなか」とあるが、これは同社の背景の説明である。同ページに載る3つの設問（Q1〜Q3）は、不正アクセスを受けた経験、対策、課題を尋ねたもので、不正アクセスにAIが関わったかどうかは尋ねていない。受けた企業の割合は回答した企業の自己申告で、受けたことに気づいていない分は入っていない可能性があると思う。数字は、同社の区分（資本金1億円）と、設問ごとに回答社数が違う点を踏まえて読む必要がある。
+                    </p>
+                    <p style="margin:0 0 4px;"><a href="https://www.tsr-net.co.jp/data/detail/1203668_1527.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 東京商工リサーチ「「不正アクセスを受けた」企業 13.2％に急上昇 「意識改革」や「専門人材の確保」 企業規模で格差」（TSRデータインサイト、2026年12月21日）</a></p>
+                    <a href="https://www.tsr-net.co.jp/data/detail/1198865_1527.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 補助出典: 東京商工リサーチ「「不正アクセスを受けた」企業は約1割 課題は「従業員の意識改革・リテラシー向上」」（TSRデータインサイト、2024年8月23日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+  <!-- 広告枠B（AdSense承認後にコードを挿入） -->
+  <tr>
+    <td class="content-cell ad-slot" data-ad-slot="b" style="padding:0 40px;">
+      <!-- AdSense code goes here -->
+    </td>
+  </tr>
+
+
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+
+          <!-- ============================================ -->
+          <!-- 🛠️ 今週のおすすめツール・リソース            -->
+          <!-- ============================================ -->
+
+          <!-- Section 2 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">🛠️ 今週のおすすめツール・リソース</h2>
+            </td>
+          </tr>
+
+          <!-- TOOL 01 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#ffffff; border:1px solid #e5e7eb; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.06); padding:24px;">
+                    <p style="margin:0 0 10px;"><span style="background:#2563eb; color:#fff; font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px; letter-spacing:0.5px;">TOOL 01</span></p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">AIバリア</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">AIがWebサイトへの不審なアクセスを見張る</span></p>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.85em;">Web Security / Access Monitoring / AI Diagnosis</span></p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;">
+                      株式会社ITLINEが、2026年11月25日に提供を始めたと、12月10日付のリリースで発表したWebサイト向けのセキュリティサービス。サイトへのアクセスとログインの成否の記録をAIが数分ごとに解析し、総当たりによるログイン試行、弱点の探索、ボットによる大量送信など、繰り返し行われる攻撃を検知する。AIが高い確度で遮断すべきと判定した接続元だけを自動で遮断し（遮断は一定時間後に自動で解除される）、判断が分かれるものは同社の担当者に通知して人が確認する。導入後1〜2週間は「通知のみ」で運用して精度を確かめてから、自動遮断に切り替える。リリースは、サイトの内部（バージョン・設定・改ざんの兆候）や外部からの見え方、公開された脆弱性情報の毎週の自動点検と、PDFレポートの出力も特長に挙げる。WAF・IPSの代わりではなく併用を勧めるとされ、すべての攻撃を防ぐことは保証せず、正しいIDとパスワードでのログイン、まだ知られていない新しい脆弱性を突く攻撃、1回のアクセスで成立する攻撃の最初の一撃などは、これだけでは防げないとしている。検知と自動遮断は24時間、人による確認と対応は平日10時〜17時である。
+                    </p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;"><strong>こんな人におすすめ：</strong>Webサイトを公開していて、セキュリティの専任の担当者を置くことが難しい中小企業や団体（リリースが挙げる利用者像）。プランは、Web診断プラン、サイト防御プラン、専用サーバープランの3つで、Web診断プランは、Webサイトを診断して結果をレポートで渡すプランとされている</p>
+                    <p class="body-text" style="margin:0 0 6px; font-size:15px; line-height:1.8; color:#374151;"><strong>料金目安：</strong>Web診断プランは、初回の診断が無料（改修が必要な項目が見つかった場合のみ、内容を確認のうえ個別に見積り）。サイト防御プランは、初期費用が個別見積り、月額費用が20,000円＋AIの利用料5,000円〜。専用サーバープランは、初期費用2,000,000円〜、月額費用70,000円〜＋AIの利用料5,000円〜＋専用サーバーの利用料。いずれも税別の参考価格で、サイト数・構成・扱う情報により変わり、サイト保守料は月額費用に含まれない（リリース、2026年12月10日付）</p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;"><strong>日本語対応：</strong>あり（リリース、サービスのページとも日本語。点検結果もAIが日本語でまとめるとリリースは書く）</p>
+                    <p style="margin:0 0 4px;"><a href="https://www.itline.co.jp/lp/aibarrier/" class="source-link" style="color:#2563eb; font-size:14px;">▶ AIバリアの詳細はこちら（サービスのページ）</a></p>
+                    <a href="https://www.prerele.com/releases/detail/55468" class="source-link" style="color:#2563eb; font-size:14px;">▶ 提供開始のリリース（ITLINE、2026年12月10日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- TOOL 02 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#ffffff; border:1px solid #e5e7eb; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.06); padding:24px;">
+                    <p style="margin:0 0 10px;"><span style="background:#2563eb; color:#fff; font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px; letter-spacing:0.5px;">TOOL 02</span></p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">Tayori</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">問い合わせへの返信案をAIが作る</span></p>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.85em;">Customer Support / Inquiry Form / AI Reply Assist</span></p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;">
+                      株式会社PR TIMESが運営するカスタマーサポートツール。12月17日付のリリースで、過去の返信やFAQをもとに問い合わせへの返信案を作る「AIアシスト返信」と、登録したWebサイトの情報をAIチャットボットの回答に使う「AIチャットボットサイトクローリング」の提供を始めたと発表した。AIアシスト返信は、担当者が返信案と参照した情報を確認し、編集してから送信するもので、AIが返信を自動送信する機能ではないと同社は書く。サイトクローリングは、登録したWebサイトの変更を1日1回確認し、取得した情報を回答に反映する。リリースの注記によると、AIアシスト返信はスタータープラン以上、サイトクローリングはエンタープライズプラン以上で使える。
+                    </p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;"><strong>こんな人におすすめ：</strong>フォームやFAQで問い合わせを受け、返信案を担当者が確認・編集してから送る体制の企業（AIアシスト返信はスタータープラン以上）</p>
+                    <p class="body-text" style="margin:0 0 6px; font-size:15px; line-height:1.8; color:#374151;"><strong>料金目安：</strong>スタータープランは月額3,800円（税抜）、プロフェッショナルプランは月額11,980円（税抜）で、初期費用は無料（公式の料金ページ、日付の記載なし。2026年12月21日に確認）。フリープラン（月額0円）の機能の欄に、AIアシスト返信はない。無料トライアルは、リリースによると、AI機能の一部を14日間無料で体験できるもので、新規に無料登録した方が、登録の翌営業日から14日間、プロフェッショナルプランを無料で試せ、お支払い情報の登録は不要（サイトクローリングのお試しは問い合わせが必要）</p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;"><strong>日本語対応：</strong>あり（公式サイト・料金ページ・リリースとも日本語）</p>
+                    <p style="margin:0 0 4px;"><a href="https://tayori.com/plan/" class="source-link" style="color:#2563eb; font-size:14px;">▶ Tayoriの詳細はこちら（料金プランのページ）</a></p>
+                    <a href="https://prtimes.jp/main/html/rd/p/000001722.000000112.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 提供開始のリリース（PR TIMES、2026年12月17日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+
+          <!-- ============================================ -->
+          <!-- 📖 用語解説・学習コーナー                    -->
+          <!-- ============================================ -->
+
+          <!-- Section 3 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">📖 用語解説・学習コーナー</h2>
+            </td>
+          </tr>
+
+          <!-- 用語解説カード -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#faf5ff; border:1px solid #e9d5ff; border-radius:8px; padding:24px;">
+                    <h3 style="margin:0 0 10px; font-size:18px; color:#1e3a5f;">特別償却（即時償却） <span style="color:#6b7280; font-size:0.85em; font-weight:400;">/ Special Depreciation</span></h3>
+                    <p style="margin:0 0 14px; font-size:14px; color:#7c3aed; font-weight:600;">一言でいうと：「設備の代金を、通常より早い時期に、多く経費にできる仕組み」</p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      NEWS 01の大綱は、中小企業経営強化税制に加える設備について、「普通償却限度額との合計でその取得価額までの特別償却（即時償却）」と、取得価額の7%（大綱が「一定の中小企業者等」とするものは10%）の税額控除との選択適用ができるとしている。設備の代金は、使える期間にわたって少しずつ経費にしていく（減価償却）のが基本で、特別償却は、その通常の償却に上乗せして、早い時期に多く経費にできる仕組みである。上乗せした結果、取得価額までを経費にできる場合を、即時償却と呼ぶ。経費にする時期が前に寄るため、その年の利益が小さくなり、法人税の納付が後ろにずれる。税額そのものを差し引く税額控除と違い、設備の代金の総額が経費になる点は変わらず、経費にする時期が変わる。
+                    </p>
+                    <p class="body-text" style="margin:0 0 0; font-size:15px; line-height:1.8; color:#374151;">
+                      <strong>ビジネスでの使いどころ：</strong>設備やソフトウエアを入れる計画があるときは、NEWS 01のように、特別償却と税額控除のどちらかを選ぶ制度かどうかを、購入の前に税理士や会計担当者に確かめる。大綱は、選択適用のほかに、設備の種類や取得価額、投資計画に書く目標といった条件も定めているため、自社の設備が条件に入るかも、あわせて確かめる。
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+
+          <!-- ============================================ -->
+          <!-- 💬 編集者コメント・コラム                    -->
+          <!-- ============================================ -->
+
+          <!-- Section 4 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">💬 編集者コメント</h2>
+            </td>
+          </tr>
+
+          <!-- 編集者コメントカード -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="column-box-cell" style="background:#fefce8; border:1px solid #fde68a; border-radius:8px; padding:24px;">
+                    <p class="body-text" style="margin:0 0 16px; font-size:15px; line-height:1.8; color:#374151;">
+                      自社の今の状態を、どこまで把握できているか。NEWS 01の与党の大綱は、経営強化税制に加える設備の要件に、投資計画へ書く給与と設備投資の目標の数値を含める。NEWS 02のAI帳票は、いま使っている帳票のPDFなどの読み込みから始まる。NEWS 03の調査は、対策に脆弱性の点検を挙げた回答が31.2%（複数回答）だった。自社のセキュリティの対策が今どうなっているかを、担当者に聞いてみてはどうか。
+                    </p>
+                    <p style="margin:0; font-size:14px; color:#92400e;">📌 今の状態を知っておくことが、次の判断の土台になります。次号は来週月曜にお届けします。</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 📚 Weeklyライブラリへのリンク（編集者コメント直後・フッター直前） -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 20px; text-align:right;">
+              <a href="../../index.html" class="library-link" style="color:#2563eb; text-decoration:none; font-size:16px; display:inline-block; transition:transform 0.2s;">
+                <span class="library-emoji" style="display:inline-block; transition:transform 0.3s;">📚</span> Weeklyライブラリへ
+              </a>
+            </td>
+          </tr>
+  <!-- 広告枠C（AdSense承認後にコードを挿入） -->
+  <tr>
+    <td class="content-cell ad-slot" data-ad-slot="c" style="padding:0 40px;">
+      <!-- AdSense code goes here -->
+    </td>
+  </tr>
+
+
+          <!-- フッター -->
+          <!-- ルール: 3行構成（タグライン／フッターナビ／著作権）で固定。Vol番号・日付・注意書きは含めない -->
+          <!-- bgcolor属性はOutlook等グラデーション非対応メーラー向けフォールバック -->
+          <tr>
+            <td bgcolor="#1e3a5f" style="background:#1e3a5f; background:linear-gradient(135deg,#1e3a5f,#2563eb); padding:24px 40px; text-align:center; color:#ffffff; font-size:13px;">
+              <p style="margin:0 0 4px;">AI×DX Weekly ｜ 中小企業のDX推進を応援するニュースレター</p>
+              <p style="margin:0 0 10px;">
+                <a href="../../index.html" style="color:#ffffff; text-decoration:underline;">バックナンバー一覧</a>
+                <span style="opacity:0.5;"> ｜ </span>
+                <a href="../../about.html" style="color:#ffffff; text-decoration:underline;">運営者情報</a>
+                <span style="opacity:0.5;"> ｜ </span>
+                <a href="../../privacy.html" style="color:#ffffff; text-decoration:underline;">プライバシーポリシー</a>
+                <span style="opacity:0.5;"> ｜ </span>
+                <a href="../../contact.html" style="color:#ffffff; text-decoration:underline;">お問い合わせ</a>
+              </p>
+              <p style="margin:0; opacity:0.7;">© 2026 AI×DX Weekly. All rights reserved.</p>
+            </td>
+          </tr>
+
+        </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
