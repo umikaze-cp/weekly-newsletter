@@ -304,6 +304,8 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | 飲食店のAI電話＋予約受付（AdvaNceD IoT）（デバイスエージェンシー） | Vol.35 |
 | freee勤怠管理代行（freee） | Vol.36 |
 | AI業務導入 90日スターターパック（SalesDock） | Vol.37 |
+| AIバリア（ITLINE） | Vol.38 |
+| Tayori（PR TIMES） | Vol.38 |
 
 運用ルール：
 - 直近5号以内に紹介したツールは再掲しない
@@ -366,6 +368,7 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | マスタデータ | Vol.35 |
 | 省力化指数 | Vol.36 |
 | シート（Seat） | Vol.37 |
+| 特別償却（即時償却） | Vol.38 |
 | BPM（ビジネスプロセスマネジメント） | Vol.10 |
 | デジタルデバイド | Vol.11 |
 | 業務棚卸し | Vol.12 |
