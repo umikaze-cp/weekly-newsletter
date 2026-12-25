@@ -602,7 +602,7 @@ Vol.26〜は編集者コメントの締めで次号の内容を予告しない�
           <!-- bgcolor属性はOutlook等グラデーション非対応メーラー向けフォールバック -->
           <tr>
             <td bgcolor="#1e3a5f" style="background:#1e3a5f; background:linear-gradient(135deg,#1e3a5f,#2563eb); padding:24px 40px; text-align:center; color:#ffffff; font-size:13px;">
-              <p style="margin:0 0 4px;">AI×DX Weekly ｜ 中小企業のDX推進を応援するニュースレター</p>
+              <p style="margin:0 0 4px;">AI×DX Weekly ｜ 中小企業のAI×DXを応援するニュースレター</p>
               <p style="margin:0 0 10px;">
                 <a href="../../index.html" style="color:#ffffff; text-decoration:underline;">バックナンバー一覧</a>
                 <span style="opacity:0.5;"> ｜ </span>
@@ -761,7 +761,7 @@ Vol.26〜は編集者コメントの締めで次号の内容を予告しない�
 <body>
   <div class="header">
     <h1>🤖 AI×DX Weekly</h1>
-    <p>中小企業のDX推進を応援するニュースレター</p>
+    <p>中小企業のAI×DXを応援するニュースレター</p>
   </div>
   <div class="container">
     <h2>📚 Weeklyライブラリ</h2>
@@ -829,7 +829,7 @@ Claude Code は work-log.md を主要参照する必要はない。
 
 | 配置場所 | テキスト | 変更頻度 |
 |---------|--------|---------|
-| HOMEページ | 「中小企業のDX推進を応援するニュースレター」 | 固定 |
+| HOMEページ | 「中小企業のAI×DXを応援するニュースレター」 | 固定 |
 | 各号ヘッダー直下 | {その号のキャッチコピー} | 号ごとに変動 |
 
 #### 運用履歴・過去 Vol の扱い
@@ -1617,7 +1617,7 @@ Phase 16 で全Vol号から削除した。
 {
   "name": "AI×DX Weekly",
   "short_name": "AI×DX Weekly",
-  "description": "中小企業のDX推進を応援するニュースレター",
+  "description": "中小企業のAI×DXを応援するニュースレター",
   "start_url": "/weekly-newsletter/",
   "display": "standalone",
   "background_color": "#f5f5f5",

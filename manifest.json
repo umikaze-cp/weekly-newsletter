@@ -1,7 +1,7 @@
 {
   "name": "AI×DX Weekly",
   "short_name": "AI×DX Weekly",
-  "description": "中小企業のDX推進を応援するニュースレター",
+  "description": "中小企業のAI×DXを応援するニュースレター",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f5f5f5",
