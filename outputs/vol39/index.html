@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://www.aidx-weekly.com/outputs/vol39/">
+  <link rel="manifest" href="../../manifest.json">
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+  <title>AI×DX Weekly - Vol.39（2026年12月28日号）</title>
+  <style>
+    /* ======================
+       タブレット対応（681px〜840px）
+       iPad縦向き768px をカバー
+       ====================== */
+    @media only screen and (min-width: 681px) and (max-width: 840px) {
+      .email-container { width: 94% !important; max-width: 800px !important; }
+      .content-cell { padding-left: 28px !important; padding-right: 28px !important; }
+      .card-cell { padding: 18px 20px !important; }
+      .body-text { font-size: 15px !important; line-height: 1.8 !important; }
+      .header-title { font-size: 28px !important; }
+      .section-heading { font-size: 21px !important; }
+    }
+
+    /* ======================
+       スマートフォン対応（680px以下）
+       iPhone / Android をカバー
+       ====================== */
+    @media only screen and (max-width: 680px) {
+      .email-container { width: 100% !important; max-width: 100% !important; }
+      .header-title { font-size: 22px !important; }
+      .content-cell { padding-left: 16px !important; padding-right: 16px !important; }
+      .card-cell { padding: 14px 14px !important; }
+      .section-heading { font-size: 18px !important; }
+      .body-text { font-size: 14px !important; line-height: 1.8 !important; }
+      .source-link { display: inline-block !important; padding: 4px 0 !important; }
+      .library-link { font-size: 13px !important; }
+    }
+    .library-link { transform-origin: right center; }
+    .library-link:hover { transform: scale(1.2); }
+    .library-link:hover .library-emoji {
+      display: inline-block;
+      animation: book-wiggle 0.4s ease-in-out;
+    }
+    @keyframes book-wiggle {
+      0% { transform: rotate(0deg); }
+      25% { transform: rotate(-8deg); }
+      50% { transform: rotate(8deg); }
+      75% { transform: rotate(-4deg); }
+      100% { transform: rotate(0deg); }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f5f5; font-family:system-ui,-apple-system,'Hiragino Sans','Yu Gothic',sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+    <tr>
+      <td align="center" style="padding:20px 10px;">
+        <!--[if mso]><table role="presentation" width="800" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+        <table role="presentation" class="email-container" width="800" cellpadding="0" cellspacing="0" style="background:#ffffff; border-radius:8px; overflow:hidden; max-width:800px; width:100%;">
+
+          <!-- ヘッダー -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#1e3a5f,#2563eb); padding:30px; text-align:center; color:#ffffff;">
+              <div style="display:inline-flex; align-items:center; gap:8px;">
+                <img src="../../images/apple-touch-icon.png" alt="" width="32" height="32" style="border-radius:6px; width:32px; height:32px;">
+                <h1 class="header-title" style="margin:0; font-size:26px; letter-spacing:1px;">AI×DX Weekly</h1>
+              </div>
+              <p style="margin:8px 0 0; font-size:14px; opacity:0.9;">Vol.39 ｜ 2026年12月28日号</p>
+              <p style="margin:12px 0 0; font-size:13px; opacity:0.75;">人手が足りない職場と、AIの手引きの案。</p>
+            </td>
+          </tr>
+
+          <!-- イントロ -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 8px;">
+              <p class="body-text" style="margin:0; font-size:15px; line-height:1.8; color:#374151;">
+                今号は、12月22日から28日の間に出た発表を3本選んだ。中小企業庁は12月25日、今後策定する予定の「中小企業AX実装ガイドライン」の意見募集版を公表し、2027年1月29日まで意見を募っている。帝国データバンクが12月24日に公表した調査では、有効回答1万169社のうち、人手不足が自社の業務や業績に影響している企業は57.4%で、影響が出ている企業のうち、AI（人工知能）の活用による効率化を対策に挙げたのは19.5%（複数回答）だった。BBIXは12月24日、あらかじめ設定された応対内容に沿って電話の一次対応をAIエージェントが行う「rusubot.ai」を同日から提供すると発表した（スマートフォンなど音声発信ができる携帯電話からの着信が対象で、番号は0067から始まり、通話料は発信者負担）。
+              </p>
+            </td>
+          </tr>
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:20px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+  <!-- 広告枠A（AdSense承認後にコードを挿入） -->
+  <tr>
+    <td class="content-cell ad-slot" data-ad-slot="a" style="padding:0 40px;">
+      <!-- AdSense code goes here -->
+    </td>
+  </tr>
+
+
+
+          <!-- ============================================ -->
+          <!-- ★ 配置順序の厳守ルール ★                      -->
+          <!-- 1. 📰 今週のニュース TOP3                    -->
+          <!-- 2. 🛠️ 今週のおすすめツール                   -->
+          <!-- 3. 📖 用語解説                              -->
+          <!-- 4. 💬 編集者コメント                        -->
+          <!-- 5. 📚 Weeklyライブラリへリンク（フッター直前）-->
+          <!-- 6. フッター                                  -->
+          <!-- ============================================ -->
+
+          <!-- ============================================ -->
+          <!-- 📰 今週のAI×DXニュース TOP3                 -->
+          <!-- ============================================ -->
+
+          <!-- Section 1 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">📰 今週のAI×DXニュース TOP3</h2>
+            </td>
+          </tr>
+
+          <!-- NEWS 01 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#f0f6ff; border:1px solid #bfdbfe; border-radius:8px; padding:24px;">
+                    <p style="margin:0 0 8px; color:#6b7280; font-size:12px; font-weight:600; letter-spacing:0.5px;">NEWS 01</p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">中小企業庁、「中小企業AX実装ガイドライン」（策定予定）の意見募集版を12月25日に公表――生成AIの活用の進め方と社内ルールのひな形を示し、意見募集は2027年1月29日まで（中小企業庁）</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">AI Transformation (AX) / Draft Guideline / Public Comment</span></p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      中小企業庁は2026年12月25日、「中小企業AX実装ガイドライン」の意見募集版を公表し、意見の募集を始めた。ガイドラインはこれから策定する予定の手引きで、今回出たのはその意見募集版である。募集の期間は2026年12月25日から2027年1月29日まで。資料は本体と、別添の「業種別AXスタートガイド」の2点である。本誌はVol.30で、業種別のガイドラインを作る計画と、19業種を想定していることを取り上げた。今回新しいのは、意見募集版の中身が公開され、意見募集の期間が示されたことである。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      意見募集版は、人口減少のもとで「人手不足」が中小企業・小規模事業者の深刻な経営課題になっていることを背景の1つに挙げる。文中の「AI」は生成AIを指す。進め方の基本は「狭く・小さく・早く」で、対象の業務を限り、影響が小さい部分から短期間で試していく。手順は「業務全体を棚卸しする」「選んだ業務をマニュアルにし、データを整える」「業務の一部をAIと分担する」「結果を見て、マニュアルを直す」の4つのステップである。導入の順序に確立した正解はないとしたうえで、現時点で有効と考えられる進め方として説明している。最初は経営者自身が、公開されている情報だけでAIを試すことを勧めている。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      本体には社内の「AI利用ルール」のひな形も載る。1〜9が共通のルールで、10〜12は、社内の資料をAIに参照させる仕組み（RAG）、AIエージェント、バイブコーディング（AIとの対話でプログラムを作る方法）を利用する場合に追加するルールである。共通のルールでは、社内に「AI安全活用責任者」（経営者や総務担当者などの兼務でもよい）を置き、業務で使うAIサービスはこの責任者が承認したものに限ること、承認するツールは原則として法人契約（事業者向けのプラン）とすることなどを定めている。ひな形は一例で、そのまま使えば十分というものではないとも断っている。
+                    </p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      別添は、省力化投資促進プランの対象19業種それぞれに、6つの活用業務案を示す。運輸業の6つは、「配送時の申し送りを標準化」「乗務・運航日報を効率作成」「遅延・運休の案内を迅速化」「乗務員・車両の配置を整理」「安全教育資料を作成」「見積依頼への回答案を作成」である。自社の業種のページで日々の仕事に近い案を探すと、始める業務を選ぶ手がかりになると思う。
+                    </p>
+                    <p style="margin:0 0 4px;"><a href="https://www.meti.go.jp/press/2026/12/20261225005.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 経済産業省「「中小企業AX実装ガイドライン（意見募集版）」を公表します」（2026年12月25日）</a></p>
+                    <a href="https://www.chusho.meti.go.jp/keiei/ax-network/index.html" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 中小企業庁「中小企業AX実装支援」（意見募集版の資料を掲載、2026年12月25日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- NEWS 02 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:8px; padding:24px;">
+                    <p style="margin:0 0 8px; color:#6b7280; font-size:12px; font-weight:600; letter-spacing:0.5px;">NEWS 02</p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">帝国データバンク、人手不足が業務や業績に影響している企業は57.4%（有効回答1万169社）と12月24日に公表――影響が出ている企業のうち、AI（人工知能）の活用による効率化を対策に挙げたのは19.5%（複数回答）（帝国データバンク）</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">Labor Shortage / Business Survey / Efficiency Measures</span></p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      帝国データバンクは12月24日、「人手不足に対する企業の意識調査（2026年）」を公表した。インターネット調査で、期間は2026年10月19日から10月31日、対象は全国2万2,025社、有効回答は1万169社（回答率46.2%）である。自社または取引先・協力会社などの人手不足が、自社の業務や業績に「大いに出ている」と答えた企業は13.2%、「少し出ている」は44.2%で、あわせた「影響あり」は57.4%だった。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      対策を尋ねた設問は、影響が「大いに出ている」「少し出ている」と答えた5,838社が、当てはまるものを複数選ぶ形式である。省力化に向けた取り組みでは、ITシステムやデジタルツールの導入による効率化が全体で22.7%（大企業38.5%、小規模企業13.2%）、AI（人工知能）の活用による効率化が19.5%だった。規模の区分は帝国データバンクの定義で、中小企業基本法に準拠しつつ全国売上高ランキングのデータを加えて分けている（中小企業には小規模企業を含む）。
+                    </p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      この調査の主題は人手不足で、AIやデジタルは対策の一部である。19.5%は、影響が出ている企業が人手不足の対策として挙げた割合で、会社がAIを導入している割合ではない。自社の対策を考えるときは、AIやITを、人手不足への手当ての1つとして並べて検討するのがよいと思う。
+                    </p>
+                    <p style="margin:0 0 4px;"><a href="https://www.tdb.co.jp/report/economic/20261224-2026laborshortage/" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 帝国データバンク「人手不足に対する企業の意識調査（2026年）」（2026年12月24日）</a></p>
+                    <a href="https://www.tdb.co.jp/resource/files/assets/d4b8e8ee91d1489c9a2abd23a4bb5219/6e25ba01e8ba401581d1777a5459d0c9/20261224_%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%BC%81%E6%A5%AD%E3%81%AE%E6%84%8F%E8%AD%98%E8%AA%BF%E6%9F%BB%EF%BC%882026%E5%B9%B4%EF%BC%89.pdf" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: 帝国データバンク 同調査の資料（母数と規模区分の定義、2026年12月24日、PDF）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- NEWS 03 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#fefce8; border:1px solid #fde68a; border-radius:8px; padding:24px;">
+                    <p style="margin:0 0 8px; color:#6b7280; font-size:12px; font-weight:600; letter-spacing:0.5px;">NEWS 03</p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">BBIX、携帯電話からの着信の一次対応をAIエージェントが行う「rusubot.ai」を12月24日から提供――初期費用30,000円、1番号あたり月額39,800円（いずれも税抜）（BBIX）</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">Voice AI / Call Answering / AI Agent</span></p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      BBIXは12月24日、BBSakura Networks、S and BTS Globalと連携し、音声AIサービス「rusubot.ai」（るすぼっと・えーあい）の提供を同日から始めると発表した。同社は、企業や自治体の電話対応業務には、人手不足や営業時間外の問い合わせ対応、多言語対応などの課題があるとしている。このサービスでは、AIエージェントがあらかじめ設定された応対内容に沿って電話の一次対応を行い、問い合わせへの回答や担当者への取り次ぎ、通話内容の要約・共有などをする。要約はメールやWebhook（外部のシステムに通知を送る仕組み）で担当者に届けられる。日本語や英語などの応対にも使えると同社は書く。
+                    </p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;">
+                      応答するのは、スマートフォンなど音声発信ができる携帯電話からの着信である。番号は0067から始まるものを使い、通話料は発信者が負担する。料金は初期費用30,000円、利用料金が1番号あたり月額39,800円（いずれも税抜）で、最小の契約は1番号。契約者は専用のWebポータルで、AIへの指示（プロンプト）を入力して応対内容を決める。BBIXは、自然な会話で用件を把握できること、月額固定のため運用コストの見通しが立てやすいことを特長として説明している。
+                    </p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      検討するときは、電話をかけてくる相手が、携帯電話から0067の番号にかけて通話料を払う形で問題がないかを、先に確かめておきたい。
+                    </p>
+                    <a href="https://www.bbix.net/information/press/2026-12-24/" class="source-link" style="color:#2563eb; font-size:14px;">▶ 出典: BBIX「電話対応をAIで支援する音声AIサービス「rusubot.ai」を提供開始」（2026年12月24日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+  <!-- 広告枠B（AdSense承認後にコードを挿入） -->
+  <tr>
+    <td class="content-cell ad-slot" data-ad-slot="b" style="padding:0 40px;">
+      <!-- AdSense code goes here -->
+    </td>
+  </tr>
+
+
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+
+          <!-- ============================================ -->
+          <!-- 🛠️ 今週のおすすめツール・リソース            -->
+          <!-- ============================================ -->
+
+          <!-- Section 2 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">🛠️ 今週のおすすめツール・リソース</h2>
+            </td>
+          </tr>
+
+          <!-- TOOL 01 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#ffffff; border:1px solid #e5e7eb; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.06); padding:24px;">
+                    <p style="margin:0 0 10px;"><span style="background:#2563eb; color:#fff; font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px; letter-spacing:0.5px;">TOOL 01</span></p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">Safia</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">生成AIへの機密情報の送信を検知して止める</span></p>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.85em;">AI Security / Input Filtering / Shadow AI</span></p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;">
+                      株式会社ChillStackのAI保護システム。同社は12月3日、標準の「ベースモデル」を搭載し、カスタムモデルの設計・構築をせずに使える「Starterプラン」「Businessプラン」の提供を始めると発表した。発表によると、Google ChromeやMicrosoft EdgeなどのWebブラウザに拡張機能を追加すると、従業員がマイナンバー・クレジットカード番号・電話番号・メールアドレスなどの個人情報や、インサイダー情報などの機密情報、APIシークレットなどのシステム情報を生成AIに送ろうとしたとき、内容を自動で判定し、AIに渡る前にブロックする。
+                    </p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;"><strong>こんな人におすすめ：</strong>専門のAI部門がない中小企業や、特定の部署・チーム単位で生成AIへの入力の対策を始めたい企業（リリースが挙げる利用者像）</p>
+                    <p class="body-text" style="margin:0 0 6px; font-size:15px; line-height:1.8; color:#374151;"><strong>料金目安：</strong>Starterプラン・Businessプランは、初期設定費用と月額49,800円〜（税抜）。初期設定費用は初月のみで、金額はリリースに記載がない。カスタムモデルの導入やオプションは別途費用がかかる（リリース、2026年12月3日付）</p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;"><strong>日本語対応：</strong>あり（公式サイトとリリースが日本語）</p>
+                    <p style="margin:0 0 4px;"><a href="https://safia.chillstack.com/" class="source-link" style="color:#2563eb; font-size:14px;">▶ Safiaの詳細はこちら（サービスのサイト）</a></p>
+                    <a href="https://chillstack.com/news/2026/12/03/1348" class="source-link" style="color:#2563eb; font-size:14px;">▶ 新プランのリリース（ChillStack、2026年12月3日）</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- TOOL 02 -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#ffffff; border:1px solid #e5e7eb; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.06); padding:24px;">
+                    <p style="margin:0 0 10px;"><span style="background:#2563eb; color:#fff; font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px; letter-spacing:0.5px;">TOOL 02</span></p>
+                    <h3 style="margin:0 0 4px; font-size:17px; color:#1e3a5f;">ChatGPT</h3>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.9em;">メールの下書きや資料の要約を頼める</span></p>
+                    <p style="margin:0 0 12px;"><span style="color:#6b7280; font-size:0.85em;">AI Chat / Writing Assist / Summarization</span></p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;">
+                      OpenAIの対話型AIサービスで、最初に頼む仕事の例は、メールの下書き、長い資料の要約、会議メモの整理の3つである（OpenAIの公式ページにも同じ用途の指示の例がある）。無料版は個人向けのサービスで、入力した内容が学習に使われることがある（設定で止められる）ため、社名・取引先・個人名・金額などの会社の情報は入れず、まず公開されている資料や、架空の内容で作った会議メモで試したい。
+                    </p>
+                    <p class="body-text" style="margin:0 0 10px; font-size:15px; line-height:1.8; color:#374151;"><strong>こんな人におすすめ：</strong>生成AIを仕事でまだ使っておらず、公開されている資料や架空の内容で、文章の下書きや要約を試してみたい人</p>
+                    <p class="body-text" style="margin:0 0 6px; font-size:15px; line-height:1.8; color:#374151;"><strong>料金目安：</strong>無料版は月額¥0（ファイルを添付したメッセージの送信は回数制限あり）。会社向けのChatGPT Businessのスタンダードシートは、1シートあたり、年払いの場合は月額¥3,050、月払いの場合は月額¥3,850（日本向けの公式料金ページの表示）。公式ヘルプによると、日本での直接の購入には消費税10%がかかる。支払う総額は申し込み画面で確かめたい。</p>
+                    <p class="body-text" style="margin:0 0 12px; font-size:15px; line-height:1.8; color:#374151;"><strong>日本語対応：</strong>あり（公式ヘルプが示すメニュー・操作の対応言語の一覧に日本語がある。対応する言語は端末などで異なる）</p>
+                    <a href="https://chatgpt.com/" class="source-link" style="color:#2563eb; font-size:14px;">▶ ChatGPT 公式サイト</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+
+          <!-- ============================================ -->
+          <!-- 📖 用語解説・学習コーナー                    -->
+          <!-- ============================================ -->
+
+          <!-- Section 3 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">📖 用語解説・学習コーナー</h2>
+            </td>
+          </tr>
+
+          <!-- 用語解説カード -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 16px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="card-cell" style="background:#faf5ff; border:1px solid #e9d5ff; border-radius:8px; padding:24px;">
+                    <h3 style="margin:0 0 10px; font-size:18px; color:#1e3a5f;">データ処理契約（DPA） <span style="color:#6b7280; font-size:0.85em; font-weight:400;">/ Data Processing Agreement</span></h3>
+                    <p style="margin:0 0 14px; font-size:14px; color:#7c3aed; font-weight:600;">一言でいうと：「預けたデータを事業者がどう扱うかを、前もって決めておく契約」</p>
+                    <p class="body-text" style="margin:0 0 14px; font-size:15px; line-height:1.8; color:#374151;">
+                      NEWS 01の意見募集版が、AIに情報を入力するときのリスクと対策の説明で取り上げている言葉である。AIサービスに文章や資料を入力すると、そのデータは事業者の側に渡るため、何のために使うのか、どう保管していつ消すのか、漏えいが起きたらどう知らせるのかを、前もって取り決めておく必要がある。意見募集版は、法人契約にはDPAが付いていて、サービスの提供の目的だけに使うこと、入力した情報を学習に使わないこと、保管や削除の方法、漏えいしたときの連絡などが定められていると説明する。ただし本誌は、どの契約でも同じだと決めつけず、申し込む前にDPAの有無と中身を自分で確かめることを勧める。
+                    </p>
+                    <p class="body-text" style="margin:0 0 0; font-size:15px; line-height:1.8; color:#374151;">
+                      <strong>ビジネスでの使いどころ：</strong>法人向けのAIサービスを申し込む前に、担当者が利用規約やDPAを開き、「学習に使われないか」「保管と削除はどうなるか」「漏えい時の連絡はどうなるか」を確認項目にする。判断に迷う点は、専門家に相談する。
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 区切り線 -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 0;">
+              <hr style="border:none; border-top:1px solid #e5e7eb; margin:0;">
+            </td>
+          </tr>
+
+          <!-- ============================================ -->
+          <!-- 💬 編集者コメント・コラム                    -->
+          <!-- ============================================ -->
+
+          <!-- Section 4 見出し -->
+          <tr>
+            <td class="content-cell" style="padding:28px 40px 16px;">
+              <h2 class="section-heading" style="margin:0; font-size:21px; color:#1e3a5f; border-left:4px solid #2563eb; padding-left:12px;">💬 編集者コメント</h2>
+            </td>
+          </tr>
+
+          <!-- 編集者コメントカード -->
+          <tr>
+            <td class="content-cell" style="padding:0 40px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="column-box-cell" style="background:#fefce8; border:1px solid #fde68a; border-radius:8px; padding:24px;">
+                    <p class="body-text" style="margin:0 0 16px; font-size:15px; line-height:1.8; color:#374151;">
+                      人手不足への対策で、AIはどの位置にあるか。NEWS 01の意見募集版は、業務の一部をAIと分担する進め方を示す。NEWS 02の調査では、影響が出ている企業の19.5%がAIでの効率化を対策に挙げた（複数回答）。NEWS 03のrusubot.aiは、携帯電話からの着信に、設定した内容に沿ってAIが一次対応する。公開されている情報だけで、よく受ける問い合わせの返信案を1通、AIに作らせるとよいと思う。
+                    </p>
+                    <p style="margin:0; font-size:14px; color:#92400e;">📌 一度下書きを作ると、直したい点が見えてきます。1月4日号は休刊し、次号は1月11日（月）にお届けします。</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 📚 Weeklyライブラリへのリンク（編集者コメント直後・フッター直前） -->
+          <tr>
+            <td class="content-cell" style="padding:8px 40px 20px; text-align:right;">
+              <a href="../../index.html" class="library-link" style="color:#2563eb; text-decoration:none; font-size:16px; display:inline-block; transition:transform 0.2s;">
+                <span class="library-emoji" style="display:inline-block; transition:transform 0.3s;">📚</span> Weeklyライブラリへ
+              </a>
+            </td>
+          </tr>
+  <!-- 広告枠C（AdSense承認後にコードを挿入） -->
+  <tr>
+    <td class="content-cell ad-slot" data-ad-slot="c" style="padding:0 40px;">
+      <!-- AdSense code goes here -->
+    </td>
+  </tr>
+
+
+          <!-- フッター -->
+          <!-- ルール: 3行構成（タグライン／フッターナビ／著作権）で固定。Vol番号・日付・注意書きは含めない -->
+          <!-- bgcolor属性はOutlook等グラデーション非対応メーラー向けフォールバック -->
+          <tr>
+            <td bgcolor="#1e3a5f" style="background:#1e3a5f; background:linear-gradient(135deg,#1e3a5f,#2563eb); padding:24px 40px; text-align:center; color:#ffffff; font-size:13px;">
+              <p style="margin:0 0 4px;">AI×DX Weekly ｜ 中小企業のAI×DXを応援するニュースレター</p>
+              <p style="margin:0 0 10px;">
+                <a href="../../index.html" style="color:#ffffff; text-decoration:underline;">バックナンバー一覧</a>
+                <span style="opacity:0.5;"> ｜ </span>
+                <a href="../../about.html" style="color:#ffffff; text-decoration:underline;">運営者情報</a>
+                <span style="opacity:0.5;"> ｜ </span>
+                <a href="../../privacy.html" style="color:#ffffff; text-decoration:underline;">プライバシーポリシー</a>
+                <span style="opacity:0.5;"> ｜ </span>
+                <a href="../../contact.html" style="color:#ffffff; text-decoration:underline;">お問い合わせ</a>
+              </p>
+              <p style="margin:0; opacity:0.7;">© 2026 AI×DX Weekly. All rights reserved.</p>
+            </td>
+          </tr>
+
+        </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
