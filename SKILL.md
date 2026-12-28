@@ -306,6 +306,8 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | AI業務導入 90日スターターパック（SalesDock） | Vol.37 |
 | AIバリア（ITLINE） | Vol.38 |
 | Tayori（PR TIMES） | Vol.38 |
+| Safia（ChillStack） | Vol.39 |
+| ChatGPT（OpenAI） | Vol.39 |
 
 運用ルール：
 - 直近5号以内に紹介したツールは再掲しない
@@ -369,6 +371,7 @@ README.md（公開URL・発行履歴）・ルート index.html の転記を照�
 | 省力化指数 | Vol.36 |
 | シート（Seat） | Vol.37 |
 | 特別償却（即時償却） | Vol.38 |
+| データ処理契約（DPA） | Vol.39 |
 | BPM（ビジネスプロセスマネジメント） | Vol.10 |
 | デジタルデバイド | Vol.11 |
 | 業務棚卸し | Vol.12 |
